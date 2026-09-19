@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "004b438ae785551728c961de",
+  "owner": "lnzlwsdd",
+  "repo": "page-e9b48addf23325487d587e7a",
+  "title": "矢矧网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e9b48addf23325487d587e7a",
+      "a": "矢矧网络",
+      "b": "免费订阅节点",
+      "entity": "矢矧网络",
+      "brand": "矢矧网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d1d2a91753f477639e3d3c2b0c6027b43a5f22a383eb2c2466e555e7acc19ba3",
+      "content": {
+        "primary_entity": "矢矧网络",
+        "keyword1": "矢矧网络",
+        "keyword2": "免费订阅节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，再导入矢矧网络订阅链接。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "先理清设备数量与流量需求，再选择矢矧网络订阅周期。",
+          "AI_CLOSING_TITLE": "选好套餐再订阅",
+          "AI_DESCRIPTION": "，围绕设备数量与流量需求提供基础版、旗舰版和团队版三档选择。基础版每月 100GB 流量、支持 3 台设备，适合手机与笔记本日常使用；旗舰版每月 300GB、5 台设备在线，配备 IPLC 专线并优化游戏加速；团队版每月 1000GB、20 台设备，适合小型团队协作。订阅配置时在客户端导入链接即可使用，年付方案比月付更划算。",
+          "AI_FEATURES_INTRO": "从设备数、流量和订阅周期三个角度快速理清选择方向。",
+          "AI_FEATURES_TITLE": "设备与套餐要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备总数匹配。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TEXT_2": "月流量从 100GB 到 1000GB，流媒体与游戏用户建议选旗舰版以上。",
+          "AI_FEATURE_TITLE_2": "流量档位选择",
+          "AI_FEATURE_TEXT_3": "年付价格为月付的十个月，旗舰版年付 ¥350 并含优先工单支持。",
+          "AI_FEATURE_TITLE_3": "订阅周期规划",
+          "AI_GUIDE_INTRO": "先确认设备和流量需求，再按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "矢矧网络提供多档海外加速订阅，基础版适合手机与笔记本日常使用，旗舰版增加 IPLC 专线与流媒体解锁，团队版覆盖更多设备与高带宽场景。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版配 IPLC 专线",
+          "AI_HIGHLIGHT_3": "年付比月付更划算",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。旗舰版为多数个人用户推荐档位，团队版适合多设备高流量场景。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据常用设备数量和月流量需求，在基础版、旗舰版和团队版中选定一档。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度和线路类型，确认与当前设备匹配。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_3": "依客户端文档配置",
+          "AI_VISUAL_TITLE": "矢矧网络订阅选择",
+          "AI_FAQ_ANSWER_1": "矢矧网络是一款面向跨境访问与加速的网络服务工具，通过订阅方式在客户端中导入配置，实现网络访问优化。",
+          "AI_FAQ_ANSWER_2": "在购买页面选择基础版、旗舰版或团队版套餐，完成支付后获取订阅链接，用于在客户端中导入。",
+          "AI_FAQ_ANSWER_3": "购买后可查看各客户端导入订阅的说明文档，Clash、Shadowrocket、v2rayN 等可在其对应配置文件中导入订阅链接。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，可在同一订阅下多设备登录使用。",
+          "AI_FAQ_ANSWER_5": "建议根据每月的流量需求和上网设备数量选择。基础版适合轻度使用，旗舰版兼顾性能与设备数，团队版适合多人共享或企业场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "矢矧网络是什么？",
+          "AI_FAQ_QUESTION_2": "如何购买和开始使用矢矧网络？",
+          "AI_FAQ_QUESTION_3": "矢矧网络支持哪些客户端？",
+          "AI_FAQ_QUESTION_4": "矢矧网络支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_5": "矢矧网络不同套餐怎么选？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "828a8ee938b417ad105fa8bef38f223d36dd126857d0439c5183a6b5c84d802c",
+    "sitemap.xml": "5d41fc11b9e0835e2f5671a81ecc5ab5a62581c83eca7310d411e1c7c70ecc7b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "4b40f18ce43387be656bb303b64c1e4dc66d224631e30d5657e7913a00877fa7"
+}
